@@ -1,0 +1,12 @@
+function predictColor() {
+    const colors = [
+        "🔴 RED",
+        "🟢 GREEN",
+        "🔵 BIG",
+        "🟡 SMALL"
+    ];
+
+    const random = Math.floor(Math.random() * colors.length);
+
+    document.getElementById("prediction").innerText = colors[random];
+}
